@@ -1,0 +1,192 @@
+{
+  "item": {
+    "id": "com.yantian.wggu",
+    "restype": "quick_app",
+    "name": "腕谷物语免费版",
+    "description": "一块手表上的单机农场 RPG：种田、钓鱼、挖矿、养动物四条路线随时切换，包含普通矿洞（120 层）与无限矿洞两种模式。完全免费、无广告、无内购、无需联网。启动时的加群提示可以直接跳过，不影响任何功能；输入提示码仅用于关闭后续启动提醒。",
+    "preview": [
+      "preview1.png",
+      "preview2.png",
+      "preview3.png",
+      "preview4.png",
+      "preview5.png"
+    ],
+    "icon": "icon.png",
+    "cover": "cover.png",
+    "author": [
+      {
+        "name": "yantian",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9": {
+      "version": "1.1.4",
+      "versionCode": 11,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.4",
+          "content": "《腕谷物语免费版》V1.1.4 更新：\n1. 主页八磁贴与矿洞入口补滚动，底部留白 24px\n2. 文本行高统一 ≥1.35×，文本列补 min-width:0\n3. 卡片与区块间距调整\n4. 补全异常记录"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.1.4",
+      "versionCode": 11,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.4",
+          "content": "《腕谷物语免费版》V1.1.4 更新：\n1. 主页八磁贴与矿洞入口补滚动，底部留白 24px\n2. 文本行高统一 ≥1.35×，文本列补 min-width:0\n3. 卡片与区块间距调整\n4. 补全异常记录"
+        }
+      ]
+    },
+    "xmb10": {
+      "version": "1.1.4",
+      "versionCode": 11,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.4",
+          "content": "《腕谷物语免费版》V1.1.4 更新：\n1. 主页八磁贴与矿洞入口补滚动，底部留白 24px\n2. 文本行高统一 ≥1.35×，文本列补 min-width:0\n3. 卡片与区块间距调整\n4. 补全异常记录"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.1.4",
+      "versionCode": 11,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.4",
+          "content": "《腕谷物语免费版》V1.1.4 更新：\n1. 主页八磁贴与矿洞入口补滚动，底部留白 24px\n2. 文本行高统一 ≥1.35×，文本列补 min-width:0\n3. 卡片与区块间距调整\n4. 补全异常记录"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.1.4",
+      "versionCode": 11,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.4",
+          "content": "《腕谷物语免费版》V1.1.4 更新：\n1. 主页八磁贴与矿洞入口补滚动，底部留白 24px\n2. 文本行高统一 ≥1.35×，文本列补 min-width:0\n3. 卡片与区块间距调整\n4. 补全异常记录"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.1.4",
+      "versionCode": 11,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.4",
+          "content": "《腕谷物语免费版》V1.1.4 更新：\n1. 主页八磁贴与矿洞入口补滚动，底部留白 24px\n2. 文本行高统一 ≥1.35×，文本列补 min-width:0\n3. 卡片与区块间距调整\n4. 补全异常记录"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.1.4",
+      "versionCode": 11,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.4",
+          "content": "《腕谷物语免费版》V1.1.4 更新：\n1. 主页八磁贴与矿洞入口补滚动，底部留白 24px\n2. 文本行高统一 ≥1.35×，文本列补 min-width:0\n3. 卡片与区块间距调整\n4. 补全异常记录"
+        }
+      ]
+    },
+    "xmws3": {
+      "version": "1.1.4",
+      "versionCode": 11,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.4",
+          "content": "《腕谷物语免费版》V1.1.4 更新：\n1. 主页八磁贴与矿洞入口补滚动，底部留白 24px\n2. 文本行高统一 ≥1.35×，文本列补 min-width:0\n3. 卡片与区块间距调整\n4. 补全异常记录"
+        }
+      ]
+    },
+    "xmws4": {
+      "version": "1.1.4",
+      "versionCode": 11,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.4",
+          "content": "《腕谷物语免费版》V1.1.4 更新：\n1. 主页八磁贴与矿洞入口补滚动，底部留白 24px\n2. 文本行高统一 ≥1.35×，文本列补 min-width:0\n3. 卡片与区块间距调整\n4. 补全异常记录"
+        }
+      ]
+    },
+    "xmws4xring": {
+      "version": "1.1.4",
+      "versionCode": 11,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.4",
+          "content": "《腕谷物语免费版》V1.1.4 更新：\n1. 主页八磁贴与矿洞入口补滚动，底部留白 24px\n2. 文本行高统一 ≥1.35×，文本列补 min-width:0\n3. 卡片与区块间距调整\n4. 补全异常记录"
+        }
+      ]
+    },
+    "xmws441": {
+      "version": "1.1.4",
+      "versionCode": 11,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.4",
+          "content": "《腕谷物语免费版》V1.1.4 更新：\n1. 主页八磁贴与矿洞入口补滚动，底部留白 24px\n2. 文本行高统一 ≥1.35×，文本列补 min-width:0\n3. 卡片与区块间距调整\n4. 补全异常记录"
+        }
+      ]
+    },
+    "xmws5": {
+      "version": "1.1.4",
+      "versionCode": 11,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.4",
+          "content": "《腕谷物语免费版》V1.1.4 更新：\n1. 主页八磁贴与矿洞入口补滚动，底部留白 24px\n2. 文本行高统一 ≥1.35×，文本列补 min-width:0\n3. 卡片与区块间距调整\n4. 补全异常记录"
+        }
+      ]
+    },
+    "xmrw5": {
+      "version": "1.1.4",
+      "versionCode": 11,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.4",
+          "content": "《腕谷物语免费版》V1.1.4 更新：\n1. 主页八磁贴与矿洞入口补滚动，底部留白 24px\n2. 文本行高统一 ≥1.35×，文本列补 min-width:0\n3. 卡片与区块间距调整\n4. 补全异常记录"
+        }
+      ]
+    },
+    "xmrw5xring": {
+      "version": "1.1.4",
+      "versionCode": 11,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.4",
+          "content": "《腕谷物语免费版》V1.1.4 更新：\n1. 主页八磁贴与矿洞入口补滚动，底部留白 24px\n2. 文本行高统一 ≥1.35×，文本列补 min-width:0\n3. 卡片与区块间距调整\n4. 补全异常记录"
+        }
+      ]
+    },
+    "xmrw6": {
+      "version": "1.1.4",
+      "versionCode": 11,
+      "file_name": "packages/universal.rpk",
+      "updatelogs": [
+        {
+          "version": "1.1.4",
+          "content": "《腕谷物语免费版》V1.1.4 更新：\n1. 主页八磁贴与矿洞入口补滚动，底部留白 24px\n2. 文本行高统一 ≥1.35×，文本列补 min-width:0\n3. 卡片与区块间距调整\n4. 补全异常记录"
+        }
+      ]
+    }
+  },
+  "ext": {}
+}
